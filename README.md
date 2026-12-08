@@ -5,10 +5,10 @@ valuable measurement to close the Sim2Real gap.
 
 **Maximize knowledge of reality per measurement.**
 
-Docs site: <https://geniuskey.github.io/reality-aware/> (Korean: <https://geniuskey.github.io/reality-aware/ko/>)
+Docs site: <https://pages.euiyun.com/reality-aware/> (Korean: <https://pages.euiyun.com/reality-aware/ko/>)
 
 Playground — run the loop on the real wafers, in a browser:
-<https://geniuskey.github.io/reality-aware/playground>
+<https://pages.euiyun.com/reality-aware/playground>
 
 ## Status
 
@@ -27,7 +27,7 @@ on clearly labelled stand-in wafers (`--synthetic`), which is how the code is te
 are never committed here and the site prints the wafer source under every results table, so a
 stand-in number cannot be read as a dataset number.
 
-See [Honest Scope](https://geniuskey.github.io/reality-aware/limitations) for what is claimed and
+See [Honest Scope](https://pages.euiyun.com/reality-aware/limitations) for what is claimed and
 what is not.
 
 ## Run the agent
@@ -83,7 +83,7 @@ metric on a binary target is balanced MAE, since plain MAE over rare failures is
 every run reports whether its uncertainty map actually ranks the dies by error.
 
 What the published run does and does not establish is on the
-[Honest Scope page](https://geniuskey.github.io/reality-aware/limitations), including the findings
+[Honest Scope page](https://pages.euiyun.com/reality-aware/limitations), including the findings
 that go against the design.
 
 ## Run the docs locally
@@ -157,4 +157,4 @@ figure cannot go stale in one place and be correct in another.
 The experiment uses the **WM-811K wafer map dataset** (Wu, Jang & Chen, IEEE Transactions on
 Semiconductor Manufacturing, 2015). No raw dataset files are committed here; download it locally and
 check the licence on the page you download from before redistributing. Details on the
-[Dataset & Design page](https://geniuskey.github.io/reality-aware/data).
+[Dataset & Design page](https://pages.euiyun.com/reality-aware/data).

@@ -15,7 +15,7 @@ function normaliseBase(value: string | undefined) {
 
 const base = normaliseBase(process.env.DOCS_BASE) ?? (isUserPages ? '/' : `/${repo}/`)
 const repoUrl = `https://github.com/${owner}/${repo}`
-const siteUrl = `https://${owner}.github.io${base}`
+const siteUrl = `https://pages.euiyun.com${base}`
 
 const title = 'NANO'
 const descriptionEn =
@@ -134,6 +134,7 @@ export default withMermaid(
     description: descriptionEn,
     base,
     cleanUrls: true,
+    sitemap: { hostname: siteUrl },
     lastUpdated: true,
     ignoreDeadLinks: false,
 
